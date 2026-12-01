@@ -1,0 +1,41 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Node modules
+node_modules/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Machine learning models
+*.joblib
+*.pkl
+
+# Secret files
+.env
+.env.*
+!.env.example
+
+# Customer dataset
+active_dashboard_dataset.csv
+
+# Build files
+dist/
+build/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Editor files
+.vscode/
+.DS_Store
+Thumbs.db
+backend/demo_training.csv
