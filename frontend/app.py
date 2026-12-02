@@ -15,10 +15,17 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
-API_URL = os.getenv(
-    "API_URL",
-    "http://127.0.0.1:8000"
-)
+# On Streamlit Community Cloud, set API_URL in App settings > Secrets.
+# When running locally, the app uses the local FastAPI backend.
+try:
+    API_URL = st.secrets["API_URL"]
+except Exception:
+    API_URL = os.getenv(
+        "API_URL",
+        "http://127.0.0.1:8000"
+    )
+
+API_URL = API_URL.rstrip("/")
 
 
 # ==========================================
